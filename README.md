@@ -276,13 +276,14 @@ pytest tests/
 ### Project Structure
 ```
 marker-utils/
-├── marker_utils/
-│   ├── __init__.py
-│   ├── cli.py              # CLI entry point
-│   ├── rename.py           # Rename functionality
-│   ├── cut.py              # Cut functionality
-│   ├── pdf_analyzer.py     # PDF structure analysis
-│   └── utils.py            # Shared utilities
+├── src/
+│   ├── marker_utils/
+│   │   ├── __init__.py
+│   │   ├── cli.py              # CLI entry point
+│   │   ├── rename.py           # Rename functionality
+│   │   ├── cut.py              # Cut functionality
+│   │   ├── pdf_analyzer.py     # PDF structure analysis
+│   │   └── utils.py            # Shared utilities
 ├── tests/
 │   ├── test_rename.py
 │   └── test_pdf_analyzer.py
